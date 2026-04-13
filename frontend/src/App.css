@@ -1,0 +1,271 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d") no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+}
+
+h2,
+h3 {
+  color: white;
+}
+
+nav {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.page-wrap {
+  min-height: 100vh;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  color: white;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.form-card {
+  max-width: 600px;
+  margin: auto;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+input,
+textarea {
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.app-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+}
+
+.version-box {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.small-input {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.btn-group button {
+  flex: 1;
+  min-width: 120px;
+}
+
+.search-input {
+  margin-bottom: 20px;
+}
+
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.check-row input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+}
+
+.dashboard-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  backdrop-filter: blur(10px);
+}
+
+.blue {
+  background: rgba(59, 130, 246, 0.7);
+}
+
+.green {
+  background: rgba(16, 185, 129, 0.7);
+}
+
+.orange {
+  background: rgba(245, 158, 11, 0.7);
+}
+
+.purple {
+  background: rgba(139, 92, 246, 0.7);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 15px;
+  border-radius: 15px;
+  margin: 12px;
+  color: white;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 10px;
+}
+.chart-box {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  overflow-x: auto;
+}
+
+.chart-area {
+  min-height: 380px;
+  display: flex;
+  align-items: flex-end;
+  gap: 22px;
+  padding: 20px 10px 10px;
+  border-left: 2px solid rgba(255, 255, 255, 0.5);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.bar-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 90px;
+}
+
+.count-label {
+  color: white;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.bar {
+  width: 60px;
+  border-radius: 12px 12px 0 0;
+  background: linear-gradient(180deg, #60a5fa, #2563eb);
+  transition: 0.3s;
+}
+
+.bar:hover {
+  transform: scaleY(1.03);
+  opacity: 0.9;
+}
+
+.x-label {
+  margin-top: 10px;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  word-break: break-word;
+}
+.line-chart-box {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}
